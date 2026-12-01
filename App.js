@@ -1,13 +1,12 @@
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
-
-import ProfileScreen from "./src/organisms/ProfileScreen";
+import ProfilePage from "./src/pages/ProfilePage";
 
 export default function App() {
   return (
     <SafeAreaProvider>
       <StatusBar style="dark" />
-      <ProfileScreen />
+      <ProfilePage />
     </SafeAreaProvider>
   );
 }
